@@ -16,13 +16,13 @@ Build it yourself: `cd front-end && VITE_DEMO=true VITE_BASE=/wasl/app/ VITE_API
 
 ### Live Project Links
 
-_The Railway links below are no longer running._
+_Both now run on GitHub Pages as a demo with sample data (see above). The old Railway deployments are no longer running._
 
 🌐 **Landing Page**  
-https://fulfilling-analysis-production-8311.up.railway.app/
+https://xtvkyx.github.io/wasl/?v=2
 
 🚀 **Live Application**  
-https://profound-motivation-production-73bc.up.railway.app/
+https://xtvkyx.github.io/wasl/app/
 
 📂 **GitHub Repository**  
 https://github.com/Raneemts/wasl
@@ -887,8 +887,8 @@ The application is deployed to a **public production environment** on [Railway](
 
 | Component | Technology | Production URL |
 |-----------|------------|----------------|
-| Landing page | Static (docs) | [Landing page](https://fulfilling-analysis-production-8311.up.railway.app/) |
-| Live app | React (Vite) | [Live app](https://profound-motivation-production-73bc.up.railway.app/) |
+| Landing page | Static (docs) | [Landing page](https://xtvkyx.github.io/wasl/?v=2) |
+| Live app | React (Vite) | [Live app](https://xtvkyx.github.io/wasl/app/) |
 | Backend API | Flask | [API](https://wasl-production-05b9.up.railway.app/api/stats) |
 | Database | MySQL | Railway-managed MySQL |
 
@@ -955,8 +955,8 @@ The application runs in **production on Railway** and in **local development** f
 
 **Production (Railway):**
 
-- Landing page — https://fulfilling-analysis-production-8311.up.railway.app/
-- Live app (React frontend) — https://profound-motivation-production-73bc.up.railway.app/
+- Landing page — https://xtvkyx.github.io/wasl/?v=2
+- Live app (React frontend) — https://xtvkyx.github.io/wasl/app/
 - Flask backend API — https://wasl-production-05b9.up.railway.app/api/stats
 - MySQL database (Railway-managed)
 
