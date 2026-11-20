@@ -1,6 +1,20 @@
 # Wasl (وصل) — Blood Donation Platform
 
+### Demo (GitHub Pages)
+
+🧪 **Try it:** https://xtvkyx.github.io/wasl/
+
+This is a **demo version with made-up data**. The real app is React + Flask + MySQL and needs a server and a database, which GitHub Pages cannot host. So for the demo, the front-end runs against a small in-browser fake of the back-end (`front-end/src/demoApi.js`). It follows the same routes and rules as `back-end/app.py`, but there is no real server, no e-mail and no shared data: everything is stored in your own browser and can be reset from the banner at the top of the page.
+
+Demo accounts (password for all: `demo123`): `donor@demo.com`, `patient@demo.com`, `hospital@demo.com`, `admin@demo.com`.
+
+Try the full flow: log in as the patient and request blood → as the hospital confirm the request and mark it urgent → as the donor book an appointment → as the hospital confirm the donation.
+
+Build it yourself: `cd front-end && VITE_DEMO=true VITE_API_URL=https://wasl-demo.invalid/api npm run build`. The workflow in `.github/workflows/pages.yml` does this on every push to `main`.
+
 ### Live Project Links
+
+_The Railway links below are no longer running._
 
 🌐 **Landing Page**  
 https://fulfilling-analysis-production-8311.up.railway.app/

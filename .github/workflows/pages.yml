@@ -1,0 +1,55 @@
+name: Deploy demo to GitHub Pages
+
+# Builds the front-end in demo mode (VITE_DEMO=true): no server and no database,
+# the app talks to an in-browser fake back-end with made-up data (front-end/src/demoApi.js).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'front-end/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: front-end
+    env:
+      VITE_DEMO: 'true'
+      # Reserved ".invalid" domain: it can never resolve, so the demo cannot reach a real server.
+      VITE_API_URL: https://wasl-demo.invalid/api
+      VITE_BASE: /wasl/
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: front-end/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: front-end/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

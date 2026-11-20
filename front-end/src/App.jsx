@@ -32,7 +32,7 @@ import {
 } from 'lucide-react';
 import './App.css';
 
-const PRODUCTION_API = 'https://wasl-production-05b9.up.railway.app/api';
+const PRODUCTION_API = 'https://wasl-production-bd23.up.railway.app/api';
 
 function resolveApiBase() {
   let fromEnv = (import.meta.env.VITE_API_URL || '').trim();
@@ -573,43 +573,46 @@ function AuthPanel({ initialRole, authMode, setAuthMode, onSuccess }) {
   );
 }
 
+
 function LandingPage() {
   const navigate = useNavigate();
-  const [landingStats, setLandingStats] = useState({ donors: 0, donations: 0, hospitals: 0 });
-
-  useEffect(() => {
-    fetch(`${API}/stats`)
-      .then((r) => r.json())
-      .then(setLandingStats)
-      .catch(() => {});
-  }, []);
-
+  
   return (
     <div className="landing">
       <div className="landingBg" />
       <div className="landingBox">
         <WaslLogo variant="light" center withHayat />
+
         <h2 className="landingHeadline">
           كل قطرة دم <em>تفرق</em>
         </h2>
-        <p className="landingSub">منصة تربط المتبرعين بالمحتاجين في الأوقات الطارئة</p>
+
+        <p className="landingSub">
+          منصة تربط المتبرعين بالمحتاجين في الأوقات الطارئة
+        </p>
 
         <div className="landingStats">
           <div className="landingStat">
-            <b>{landingStats.donors}</b>
+            <b>٢</b>
             <span>متبرع</span>
           </div>
+
           <div className="landingStat">
-            <b>{landingStats.donations}</b>
+            <b>١</b>
             <span>عملية تبرع</span>
           </div>
+
           <div className="landingStat">
-            <b>{landingStats.hospitals}</b>
-            <span>مستشفى</span>
+            <b>١٨</b>
+            <span>المستشفيات</span>
           </div>
         </div>
 
-        <button type="button" className="roleCard roleCardAdmin" onClick={() => navigate('/login/admin')}>
+        <button
+          type="button"
+          className="roleCard roleCardAdmin"
+          onClick={() => navigate('/login/admin')}
+        >
           <Shield className="rIcon" />
           <div>
             <strong>تسجيل دخول المشرف</strong>
@@ -619,8 +622,13 @@ function LandingPage() {
         </button>
 
         <p className="whoAreYou">من أنت؟</p>
+
         <div className="roleCards">
-          <button type="button" className="roleCard" onClick={() => navigate('/login/donor')}>
+          <button
+            type="button"
+            className="roleCard"
+            onClick={() => navigate('/login/donor')}
+          >
             <Droplet className="rIcon" />
             <div>
               <strong>متبرع</strong>
@@ -629,7 +637,11 @@ function LandingPage() {
             <ChevronLeft className="rArrow" />
           </button>
 
-          <button type="button" className="roleCard" onClick={() => navigate('/login/patient')}>
+          <button
+            type="button"
+            className="roleCard"
+            onClick={() => navigate('/login/patient')}
+          >
             <Users className="rIcon" />
             <div>
               <strong>قريب المريض</strong>
@@ -638,7 +650,11 @@ function LandingPage() {
             <ChevronLeft className="rArrow" />
           </button>
 
-          <button type="button" className="roleCard roleCardHospital" onClick={() => navigate('/login/hospital')}>
+          <button
+            type="button"
+            className="roleCard roleCardHospital"
+            onClick={() => navigate('/login/hospital')}
+          >
             <Building2 className="rIcon" />
             <div>
               <strong>مستشفى</strong>

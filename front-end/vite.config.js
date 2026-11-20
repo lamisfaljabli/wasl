@@ -15,6 +15,8 @@ export default defineConfig(({ mode }) => {
   }
 
   return {
+    // GitHub Pages serves the demo from /<repo>/, so the workflow sets VITE_BASE.
+    base: process.env.VITE_BASE || env.VITE_BASE || '/',
     plugins: [react()],
     define: {
       'import.meta.env.VITE_API_URL': JSON.stringify(apiUrl),
