@@ -1,13 +1,15 @@
 name: Deploy demo to GitHub Pages
 
-# Builds the front-end in demo mode (VITE_DEMO=true): no server and no database,
-# the app talks to an in-browser fake back-end with made-up data (front-end/src/demoApi.js).
+# One Pages site: the landing page (docs/) at the root and the demo app (front-end/) under /app/.
+# The app is built in demo mode (VITE_DEMO=true): no server and no database, it talks to an
+# in-browser fake back-end with made-up data (front-end/src/demoApi.js).
 
 on:
   push:
     branches: [main]
     paths:
       - 'front-end/**'
+      - 'docs/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -30,7 +32,7 @@ jobs:
       VITE_DEMO: 'true'
       # Reserved ".invalid" domain: it can never resolve, so the demo cannot reach a real server.
       VITE_API_URL: https://wasl-demo.invalid/api
-      VITE_BASE: /wasl/
+      VITE_BASE: /wasl/app/
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -40,9 +42,16 @@ jobs:
           cache-dependency-path: front-end/package-lock.json
       - run: npm ci
       - run: npm run build
+      - name: Assemble site (landing page at the root, demo app under /app/)
+        working-directory: ${{ github.workspace }}
+        run: |
+          mkdir -p site/app
+          cp -r docs/. site/
+          rm -rf site/package.json site/railway.json site/scripts
+          cp -r front-end/dist/. site/app/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: front-end/dist
+          path: site
 
   deploy:
     needs: build
