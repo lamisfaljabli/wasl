@@ -2,9 +2,9 @@
 
 ### Demo (GitHub Pages)
 
-🌐 **Landing page:** https://xtvkyx.github.io/wasl/
+🌐 **Landing page:** https://lamisfaljabli.github.io/wasl/
 
-🧪 **Try the demo app:** https://xtvkyx.github.io/wasl/app/
+🧪 **Try the demo app:** https://lamisfaljabli.github.io/wasl/app/
 
 This is a **demo version with made-up data**. The real app is React + Flask + MySQL and needs a server and a database, which GitHub Pages cannot host. So for the demo, the front-end runs against a small in-browser fake of the back-end (`front-end/src/demoApi.js`). It follows the same routes and rules as `back-end/app.py`, but there is no real server, no e-mail and no shared data: everything is stored in your own browser and can be reset from the banner at the top of the page.
 
@@ -19,10 +19,10 @@ Build it yourself: `cd front-end && VITE_DEMO=true VITE_BASE=/wasl/app/ VITE_API
 _Both now run on GitHub Pages as a demo with sample data (see above). The old Railway deployments are no longer running._
 
 🌐 **Landing Page**  
-https://xtvkyx.github.io/wasl/?v=2
+https://lamisfaljabli.github.io/wasl/?v=2
 
 🚀 **Live Application**  
-https://xtvkyx.github.io/wasl/app/
+https://lamisfaljabli.github.io/wasl/app/
 
 📂 **GitHub Repository**  
 https://github.com/Raneemts/wasl
@@ -887,8 +887,8 @@ The application is deployed to a **public production environment** on [Railway](
 
 | Component | Technology | Production URL |
 |-----------|------------|----------------|
-| Landing page | Static (docs) | [Landing page](https://xtvkyx.github.io/wasl/?v=2) |
-| Live app | React (Vite) | [Live app](https://xtvkyx.github.io/wasl/app/) |
+| Landing page | Static (docs) | [Landing page](https://lamisfaljabli.github.io/wasl/?v=2) |
+| Live app | React (Vite) | [Live app](https://lamisfaljabli.github.io/wasl/app/) |
 | Backend API | Flask | [API](https://wasl-production-05b9.up.railway.app/api/stats) |
 | Database | MySQL | Railway-managed MySQL |
 
@@ -955,8 +955,8 @@ The application runs in **production on Railway** and in **local development** f
 
 **Production (Railway):**
 
-- Landing page — https://xtvkyx.github.io/wasl/?v=2
-- Live app (React frontend) — https://xtvkyx.github.io/wasl/app/
+- Landing page — https://lamisfaljabli.github.io/wasl/?v=2
+- Live app (React frontend) — https://lamisfaljabli.github.io/wasl/app/
 - Flask backend API — https://wasl-production-05b9.up.railway.app/api/stats
 - MySQL database (Railway-managed)
 
