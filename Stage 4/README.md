@@ -1,7 +1,26 @@
-<!-- ===================== Stage 4 ===================== -->
-<!-- Sprint Planning & Development Execution -->
+<a id="top"></a>
+
+<p align="center">
+
+[![← Home](https://img.shields.io/badge/%E2%86%90_Home-0f0008?style=for-the-badge)](../README.md) [![← Stage 3](https://img.shields.io/badge/%E2%86%90_Stage_3-7b0014?style=for-the-badge)](../Stage%203/README.md) [![Stage 5: Project Closure →](https://img.shields.io/badge/Stage_5%3A_Project_Closure_%E2%86%92-a0001c?style=for-the-badge)](../Stage%205/README.md)
+
+</p>
 
 # Stage 4 — Sprint Planning & Development Execution
+
+| # | On this page |
+|:-:|---|
+| 1 | [Sprint Planning (Task 0)](#1-sprint-planning-task-0) |
+| 2 | [Development Execution (Task 1)](#2-development-execution-task-1) |
+| 3 | [Monitoring Progress (Task 2)](#3-monitoring-progress-task-2) |
+| 4 | [Sprint Reviews & Retrospectives (Task 3)](#4-sprint-reviews--retrospectives-task-3) |
+| 5 | [Integration & QA Testing (Task 4)](#5-integration--qa-testing-task-4) |
+| 6 | [Deliverables (Task 5)](#6-deliverables-task-5) |
+| 7 | [Final Summary](#7-final-summary) |
+| 8 | [Project Resources](#8-project-resources) |
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 1. Sprint Planning (Task 0)
 
@@ -59,6 +78,9 @@ The team used the **MoSCoW method**:
 
 ---
 
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## 2. Development Execution (Task 1)
 
 <!-- Initial implementation -->
@@ -107,9 +129,12 @@ At the time of Stage 4 reporting, due to time constraints:
 - However, **core setup, architecture, and planning were successfully achieved**
 - The MVP is **deployed on Railway** and accessible via public URLs (see Section 8)
 
-Remaining integration work (notifications, UI polish, and deployment) was completed during Stage 5 (see the root README).
+Remaining integration work (notifications, UI polish, and deployment) was completed during Stage 5 (see [Stage 5 — Project Closure](../Stage%205/README.md)).
 
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 3. Monitoring Progress (Task 2)
 
@@ -137,6 +162,9 @@ Based on meeting feedback, several improvements and feature changes were identif
 - Clarified donation restrictions and user guidance
 
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 4. Sprint Reviews & Retrospectives (Task 3)
 
@@ -195,6 +223,14 @@ Additional requirements:
 - Perform Gorilla Testing
 - Add an Admin page for hospital verification
 
+#### Meeting 6
+
+No formal meeting notes were recorded.
+
+#### Meeting 7
+
+ADD LATER
+
 ---
 
 ### Sprint Retrospective
@@ -221,6 +257,9 @@ Additional requirements:
 - Increase testing coverage before deployment
 
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 5. Integration & QA Testing (Task 4)
 
@@ -272,8 +311,8 @@ The application is deployed to a **public production environment** on [Railway](
 
 | Component | Technology | Production URL |
 |-----------|------------|----------------|
-| Landing page | Static (docs) | [Landing page](https://fulfilling-analysis-production-8311.up.railway.app/) |
-| Live app | React (Vite) | [Live app](https://profound-motivation-production-73bc.up.railway.app/) |
+| Landing page | Static (docs) | [Landing page](https://lamisfaljabli.github.io/wasl/?v=2) |
+| Live app | React (Vite) | [Live app](https://lamisfaljabli.github.io/wasl/app/) |
 | Backend API | Flask | [API](https://wasl-production-05b9.up.railway.app/api/stats) |
 | Database | MySQL | Railway-managed MySQL |
 
@@ -282,6 +321,9 @@ The application is deployed to a **public production environment** on [Railway](
 - Advanced automated testing
 
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 6. Deliverables (Task 5)
 
@@ -297,6 +339,9 @@ The application is deployed to a **public production environment** on [Railway](
 - ✅ Production Deployment (Railway)
 
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 7. Final Summary
 
@@ -315,6 +360,9 @@ The project successfully achieved:
 Although some MVP features remain incomplete, the team delivered a working deployed application with a strong planning process and technical foundation.
 
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 8. Project Resources
 
@@ -340,8 +388,8 @@ The application runs in **production on Railway** and in **local development** f
 
 **Production (Railway):**
 
-- Landing page — https://fulfilling-analysis-production-8311.up.railway.app/
-- Live app (React frontend) — https://profound-motivation-production-73bc.up.railway.app/
+- Landing page — https://lamisfaljabli.github.io/wasl/?v=2
+- Live app (React frontend) — https://lamisfaljabli.github.io/wasl/app/
 - Flask backend API — https://wasl-production-05b9.up.railway.app/api/stats
 - MySQL database (Railway-managed)
 
@@ -352,3 +400,13 @@ The application runs in **production on Railway** and in **local development** f
 - MySQL (Database)
 
 Changes merged to `main` on GitHub are deployed automatically to Railway.
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
+<p align="center">
+
+[![← Home](https://img.shields.io/badge/%E2%86%90_Home-0f0008?style=for-the-badge)](../README.md) [![← Stage 3](https://img.shields.io/badge/%E2%86%90_Stage_3-7b0014?style=for-the-badge)](../Stage%203/README.md) [![Stage 5: Project Closure →](https://img.shields.io/badge/Stage_5%3A_Project_Closure_%E2%86%92-a0001c?style=for-the-badge)](../Stage%205/README.md)
+
+</p>

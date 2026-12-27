@@ -1,6 +1,33 @@
+<a id="top"></a>
+
+<p align="center">
+
+[![← Home](https://img.shields.io/badge/%E2%86%90_Home-0f0008?style=for-the-badge)](../README.md) [![Stage 2: Project Charter →](https://img.shields.io/badge/Stage_2%3A_Project_Charter_%E2%86%92-a0001c?style=for-the-badge)](../Stage%202/README.md)
+
+</p>
+
 # Stage 1 Report
 
+| # | On this page |
+|:-:|---|
+| 1 | [Team Formation and Idea Development](#team-formation-and-idea-development) |
+| 2 | [Team Formation Overview](#1-team-formation-overview) |
+| 3 | [Research and Brainstorming](#2-research-and-brainstorming) |
+| 4 | [Idea Evaluation](#3-idea-evaluation) |
+| 5 | [Selected MVP Concept](#4-selected-mvp-concept) |
+| 6 | [Project Name](#project-name) |
+| 7 | [Key MVP Features](#5-key-mvp-features) |
+| 8 | [Potential Challenges](#6-potential-challenges) |
+| 9 | [Opportunities](#7-opportunities) |
+| 10 | [Reason for Selecting This Idea](#8-reason-for-selecting-this-idea) |
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Team Formation and Idea Development
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 1. Team Formation Overview
 
@@ -10,8 +37,8 @@ At the beginning of the project, our team held a meeting to introduce ourselves 
 
 | Name                 | Role               | Responsibilities                                                                 |
 | -------------------- | ------------------ | -------------------------------------------------------------------------------- |
-| Ahmed Khalid Alomani | UI/UX Designer     | Designing the interface layout and making sure the application is easy to use    |
-| Amjad Khalid Alomani | Database Engineer  | Designing and managing the database structure                                    |
+| Ahmed Khalid AlOmani | UI/UX Designer     | Designing the interface layout and making sure the application is easy to use    |
+| Amjad Khalid AlOmani | Database Engineer  | Designing and managing the database structure                                    |
 | Lamis Fahad Aljabli   | Frontend Developer | Building the user interface and connecting it with the backend                   |
 | Raneem Tarik Alsaqat | Backend Developer  | Implementing the application logic and connecting the frontend with the database |
 
@@ -23,7 +50,10 @@ We also plan to divide tasks clearly between team members and hold regular discu
 
 ---
 
-# 2. Research and Brainstorming
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+## 2. Research and Brainstorming
 
 During the brainstorming stage, we discussed several possible project ideas. Our goal was to find an idea that solves a real problem and is still possible to implement within the time of the project.
 
@@ -67,7 +97,10 @@ We decided not to choose this idea because similar systems already exist, so it 
 
 ---
 
-# 3. Idea Evaluation
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+## 3. Idea Evaluation
 
 To choose the best idea, we evaluated each option based on several criteria:
 
@@ -80,7 +113,13 @@ After discussing these points, we selected the idea that seemed both impactful a
 
 ---
 
-# 4. Selected MVP Concept
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+## 4. Selected MVP Concept
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## Project Name
 
@@ -110,7 +149,10 @@ The platform is mainly intended for:
 
 ---
 
-# 5. Key MVP Features
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+## 5. Key MVP Features
 
 For the first version of the project (MVP), we plan to include the following features:
 
@@ -123,7 +165,10 @@ These features represent the core functionality needed to demonstrate the main i
 
 ---
 
-# 6. Potential Challenges
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+## 6. Potential Challenges
 
 Some challenges we identified include:
 
@@ -133,7 +178,10 @@ Some challenges we identified include:
 
 ---
 
-# 7. Opportunities
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+## 7. Opportunities
 
 This platform could have several positive impacts:
 
@@ -143,6 +191,19 @@ This platform could have several positive impacts:
 
 ---
 
-# 8. Reason for Selecting This Idea
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+## 8. Reason for Selecting This Idea
 
 We selected the Wasl platform because it solves a real problem and has a meaningful social impact. It is also technically possible to build within the timeframe of the project and fits well with the skills of our team members.
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
+<p align="center">
+
+[![← Home](https://img.shields.io/badge/%E2%86%90_Home-0f0008?style=for-the-badge)](../README.md) [![Stage 2: Project Charter →](https://img.shields.io/badge/Stage_2%3A_Project_Charter_%E2%86%92-a0001c?style=for-the-badge)](../Stage%202/README.md)
+
+</p>

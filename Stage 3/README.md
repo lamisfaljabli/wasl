@@ -1,4 +1,23 @@
-> **Note:** Final implementation uses React (Vite), Flask, and email/in-app notifications. See the [root README](../README.md) for the delivered architecture.
+<a id="top"></a>
+
+<p align="center">
+
+[![← Home](https://img.shields.io/badge/%E2%86%90_Home-0f0008?style=for-the-badge)](../README.md) [![← Stage 2](https://img.shields.io/badge/%E2%86%90_Stage_2-7b0014?style=for-the-badge)](../Stage%202/README.md) [![Stage 4: Sprints & Development →](https://img.shields.io/badge/Stage_4%3A_Sprints_%26_Development_%E2%86%92-a0001c?style=for-the-badge)](../Stage%204/README.md)
+
+</p>
+
+# Stage 3
+
+| # | On this page |
+|:-:|---|
+| 1 | [Stage 3 — User Stories & Mockups](#stage-3--user-stories--mockups) |
+| 2 | [Stage 3 — System Architecture](#stage-3--system-architecture) |
+| 3 | [Stage 3 — API Specifications](#stage-3--api-specifications) |
+| 4 | [SCM and QA Plans](#scm-and-qa-plans) |
+| 5 | [Technical Justifications](#technical-justifications) |
+| 6 | [Attached Diagrams and Supporting Files](#attached-diagrams-and-supporting-files) |
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## Stage 3 — User Stories & Mockups
  
@@ -84,30 +103,36 @@ Three main screens were designed for the MVP:
 - **Donor Home** — Case cards with blood type badge, progress bar, urgency tag, distance, and donate button
 - **Patient Family — New Request Form** — Blood type grid selector, bag count, hospital name, contact number, urgency toggle
 - **Hospital Dashboard** — Stats grid (active cases, monthly donations, most-requested type, completion rate) + case list with confirm button
-> Interactive mockups are described above; the deployed web app is linked in the [root README](../README.md).
+> Interactive mockups are described above; the deployed web app is linked in the [main README](../README.md).
 
 ---
  
 *Wasl — Connecting donors with those who need them most.*
 ---
 
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Stage 3 — System Architecture
 
 The Wasl system follows a client-server architecture designed for real-time interaction between users (donors, patient families, and hospitals).
 
-The mobile application (front-end) is developed using React Native and serves as the interface for all users. It communicates with the back-end through RESTful API requests.
+> **Implementation note:** Early planning considered a React Native mobile app with Node.js/Express and Firebase push notifications. The delivered MVP uses the stack described in [Technical Justifications](#technical-justifications) below.
 
-The back-end is built using Node.js and Express, which handles business logic such as creating blood requests, matching donors, managing case status, and sending notifications.
+The web application (front-end) is built with **React (Vite)** and serves as the interface for all users. It communicates with the back-end through RESTful API requests.
 
-A centralized database (MySQL) stores all system data, including users, blood requests, and donations.
+The back-end is built using **Python (Flask)**, which handles business logic such as creating blood requests, matching donors, managing case status, and sending notifications.
 
-Firebase Cloud Messaging (FCM) is used as an external service to deliver real-time notifications to donors when a matching case is created and to update patients on request progress.
+A centralized database (**MySQL**) stores all system data, including users, blood requests, and donations.
+
+**In-app notifications** and **email alerts** (via Resend in production, SMTP for local development) notify matching donors when urgent cases are confirmed and keep patients updated on request progress.
 
 Data flows as follows:  
-Users interact with the mobile app → requests are sent to the back-end → data is processed and stored in the database → notifications are triggered via Firebase → updates are reflected back in the app in real time.
-
-The architecture ensures scalability, fast response time, and reliable communication between all system components.
+Users interact with the web app → requests are sent to the back-end → data is processed and stored in the database → in-app and email notifications are triggered → updates are reflected back in the app.
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## Stage 3 — API Specifications
 
@@ -250,6 +275,9 @@ Hospital confirms donation
 }
 ```
 
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## SCM and QA Plans
 
 ### Source Control Management (SCM)
@@ -278,29 +306,68 @@ Regular testing ensures the system works as expected and improves overall qualit
 
 ---
 
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Technical Justifications
 
 The following technologies were selected based on project requirements:
 
-- React Native: Allows building a cross-platform mobile application efficiently
-- Python (Flask or Django): Provides a reliable and scalable backend for handling APIs, business logic, authentication, and request management.
-- MySQL: Suitable for structured relational data such as users, requests, and donations
-- Firebase Cloud Messaging (FCM): Enables real-time push notifications for emergency cases
+- React (Vite): Provides a fast and responsive user interface for the web application.
+- Flask: Lightweight Python framework used to build RESTful APIs and application logic.
+- MySQL: Suitable for structured relational data such as users, requests, and donation records.
+- JWT Authentication: Provides secure user authentication and session management.
+- Email Notifications: Used to notify donors about urgent blood requests that match their blood type.
+- Railway: Used for cloud deployment and public access to the application.
 
 These technologies were chosen because they are reliable, widely used, and suitable for building scalable real-time applications like Wasl.
 
 ---
 
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## Attached Diagrams and Supporting Files
 
-For easier navigation and evaluation, all required technical diagrams and supporting files are included in the project repository root directory:
+For easier navigation and evaluation, all required technical diagrams and supporting files are included below.
 
-- **System Architecture Diagram:** [arch_diagram.JPG](../arch_diagram.JPG)
-- **Data Flow Diagram:** [dataflow_diagram.png](../dataflow_diagram.png)
-- **UML / Class Diagram:** [wasal_uml_1.png](../wasal_uml_1.png)
-- **Entity Relationship Diagram (ERD):** [wasl_erd.jpeg](../wasl_erd.jpeg)
-- **Sequence Diagram 1 — Patient Family Posts Request:** [seq1_post_request_3.PNG](../seq1_post_request_3.PNG)
-- **Sequence Diagram 2 — Donor Responds to Request:** [seq2_donor_donates_3.jpeg](../seq2_donor_donates_3.jpeg)
-- **Sequence Diagram 3 — Hospital Confirms Donation:** [sequence diagram3.jpeg](../sequence%20diagram3.jpeg)
+### System Architecture Diagram
+
+![System Architecture Diagram](../arch_diagram.JPG)
+
+### Data Flow Diagram
+
+![Data Flow Diagram](../dataflow_diagram.png)
+
+### UML / Class Diagram
+
+![UML Class Diagram](../wasal_uml_1.png)
+
+### Entity Relationship Diagram (ERD)
+
+![ERD](../wasl_erd.jpeg)
+
+### Sequence Diagram 1 — Patient Family Posts Request
+
+![Sequence Diagram 1](../seq1_post_request_3.PNG)
+
+### Sequence Diagram 2 — Donor Responds to Request
+
+![Sequence Diagram 3](../sequence%20diagram3.jpeg)
+
+### Sequence Diagram 3 — Hospital Confirms Donation
+
+![Sequence Diagram 2](../seq2_donor_donates_3.jpeg)
+
 
 These files provide complete visual documentation for system structure, workflow, and database design as required for Stage 3.
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
+<p align="center">
+
+[![← Home](https://img.shields.io/badge/%E2%86%90_Home-0f0008?style=for-the-badge)](../README.md) [![← Stage 2](https://img.shields.io/badge/%E2%86%90_Stage_2-7b0014?style=for-the-badge)](../Stage%202/README.md) [![Stage 4: Sprints & Development →](https://img.shields.io/badge/Stage_4%3A_Sprints_%26_Development_%E2%86%92-a0001c?style=for-the-badge)](../Stage%204/README.md)
+
+</p>

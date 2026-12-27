@@ -1,4 +1,23 @@
+<a id="top"></a>
+
+<p align="center">
+
+[![← Home](https://img.shields.io/badge/%E2%86%90_Home-0f0008?style=for-the-badge)](../README.md) [![← Stage 4](https://img.shields.io/badge/%E2%86%90_Stage_4-7b0014?style=for-the-badge)](../Stage%204/README.md)
+
+</p>
+
 # Stage 5 — Project Closure
+
+| # | On this page |
+|:-:|---|
+| 1 | [Results Summary](#1-results-summary) |
+| 2 | [Lessons Learned](#2-lessons-learned) |
+| 3 | [Team Retrospective](#3-team-retrospective) |
+| 4 | [Final Deliverables](#4-final-deliverables) |
+| 5 | [Final Summary](#5-final-summary) |
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 1. Results Summary
 
@@ -44,6 +63,9 @@ The final version of Wasl includes:
 - Presentation slides completed
 
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 2. Lessons Learned
 
@@ -91,6 +113,9 @@ Several testing sessions were conducted to ensure successful communication betwe
 
 ---
 
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## 3. Team Retrospective
 
 At the end of the project, the team discussed the overall experience and reflected on what was learned.
@@ -124,6 +149,9 @@ For future projects, the team recommends:
 
 ---
 
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## 4. Final Deliverables
 
 ### Completed Deliverables
@@ -144,6 +172,9 @@ For future projects, the team recommends:
 
 ---
 
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## 5. Final Summary
 
 The Wasl project successfully progressed through all project stages, from idea development and planning to implementation, deployment, and presentation.
@@ -151,3 +182,13 @@ The Wasl project successfully progressed through all project stages, from idea d
 The team delivered a functional MVP that demonstrates the core concept of connecting blood donors with people in need. In addition to completing the application, the team gained valuable experience in software engineering, collaboration, deployment, testing, and project management.
 
 The project achieved its primary objectives and provides a strong foundation for future improvements and expansion.
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
+<p align="center">
+
+[![← Home](https://img.shields.io/badge/%E2%86%90_Home-0f0008?style=for-the-badge)](../README.md) [![← Stage 4](https://img.shields.io/badge/%E2%86%90_Stage_4-7b0014?style=for-the-badge)](../Stage%204/README.md)
+
+</p>

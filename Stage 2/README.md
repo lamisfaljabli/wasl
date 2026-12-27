@@ -1,4 +1,23 @@
+<a id="top"></a>
+
+<p align="center">
+
+[![← Home](https://img.shields.io/badge/%E2%86%90_Home-0f0008?style=for-the-badge)](../README.md) [![← Stage 1](https://img.shields.io/badge/%E2%86%90_Stage_1-7b0014?style=for-the-badge)](../Stage%201/README.md) [![Stage 3: Design & Architecture →](https://img.shields.io/badge/Stage_3%3A_Design_%26_Architecture_%E2%86%92-a0001c?style=for-the-badge)](../Stage%203/README.md)
+
+</p>
+
 # Stage 2: Project Charter
+
+| # | On this page |
+|:-:|---|
+| 1 | [Project Objectives](#1-project-objectives) |
+| 2 | [Stakeholders and Roles](#2-stakeholders-and-roles) |
+| 3 | [Scope](#3-scope) |
+| 4 | [Risks and Mitigation](#4-risks-and-mitigation) |
+| 5 | [High-Level Plan](#5-high-level-plan) |
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 1. Project Objectives
 
@@ -11,6 +30,9 @@ The purpose of this project is to develop a web-based platform (Wasl) that conne
 - Notify relevant donors within a short time after an emergency request is created.
 
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 2. Stakeholders and Roles
 
@@ -29,29 +51,30 @@ The purpose of this project is to develop a web-based platform (Wasl) that conne
 
 | Name | Role | Responsibilities |
 |----------------------|--------------------|------------------|
-| Ahmed Khalid Alomani | UI/UX Designer | Design user interface and improve user experience |
-| Amjad Khalid Alomani | Database Engineer | Design and manage database |
+| Ahmed Khalid Al-Omani | UI/UX Designer | Design user interface and improve user experience |
+| Amjad Khalid Al-Omani | Database Engineer | Design and manage database |
 | Lamis Fahad Aljabli | Frontend Developer | Build UI and connect to backend |
 | Raneem Tarik Alsaqat | Backend Developer | Implement logic and APIs |
 
 ---
 
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## 3. Scope
 
-### In-Scope
-- User registration (Donor / Patient / Hospital)
-- Blood request creation
-- Search by blood type
-- Emergency notifications
-- Basic user profiles
-
-### Out-of-Scope
-- Payment systems
-- Integration with real hospital systems
-- Advanced medical records
-- Real-time GPS tracking (for MVP stage)
+| In-Scope | Out-of-Scope |
+|---|---|
+| User registration (Donor / Patient / Hospital) | Payment systems |
+| Blood request creation | Integration with real hospital systems |
+| Search by blood type | Advanced medical records |
+| Emergency notifications | Real-time GPS tracking (for MVP stage) |
+| Basic user profiles |  |
 
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 4. Risks and Mitigation
 
@@ -63,6 +86,9 @@ The purpose of this project is to develop a web-based platform (Wasl) that conne
 | Poor communication | Hold weekly meetings and use Discord |
 
 ---
+
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## 5. High-Level Plan
 
@@ -78,7 +104,17 @@ The purpose of this project is to develop a web-based platform (Wasl) that conne
 |  | - Backend development (API implementation) | |
 |  | - Frontend development (UI screens) | |
 |  | - Database integration | |
-| Stage 5 | Testing & Final Delivery | Week 9–10 |
+| Stage 5 | Testing & Final Delivery | Completed |
 |  | - System testing | |
 |  | - Bug fixing | |
 |  | - Final presentation | |
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
+<p align="center">
+
+[![← Home](https://img.shields.io/badge/%E2%86%90_Home-0f0008?style=for-the-badge)](../README.md) [![← Stage 1](https://img.shields.io/badge/%E2%86%90_Stage_1-7b0014?style=for-the-badge)](../Stage%201/README.md) [![Stage 3: Design & Architecture →](https://img.shields.io/badge/Stage_3%3A_Design_%26_Architecture_%E2%86%92-a0001c?style=for-the-badge)](../Stage%203/README.md)
+
+</p>
